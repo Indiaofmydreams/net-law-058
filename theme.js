@@ -13,3 +13,10 @@ document.addEventListener('click',e=>{if(!pop.hidden&&!pop.contains(e.target)&&!
 document.addEventListener('keydown',e=>{if(e.key==='Escape')close(true)})}
 if(mb)mb.onclick=()=>{t.m=d.dataset.mode==='dark'?'light':'dark';save();apply();say(t.m==='dark'?'Dark mode on':'Light mode on')};
 apply();})();
+/* "All exams" button: a bold pill back to the main landing page on every UGC NET page. Sits in the text-size strip where that exists, otherwise in a slim bar above the header. Styled in theme.css (.nl-allexams, #nl-back). */
+(function(){var ICON='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10v10h13V10"/></svg>';
+function mk(){var a=document.createElement('a');a.className='nl-allexams';a.href='/';a.setAttribute('aria-label','Back to all exams');a.innerHTML=ICON+'<span>All exams</span>';return a}
+function inBar(){try{if(document.querySelector('.nl-allexams'))return true;var b=document.getElementById('a11y-bar');if(b){b.insertBefore(mk(),b.firstChild);return true}}catch(e){return true}return false}
+function ownBar(){try{if(document.querySelector('.nl-allexams'))return;var h=document.querySelector('header.site-header')||document.querySelector('header');if(!h||!h.parentNode)return;var bar=document.createElement('div');bar.id='nl-back';bar.setAttribute('role','navigation');bar.setAttribute('aria-label','Switch exam');bar.appendChild(mk());var c=document.createElement('span');c.className='nl-back-ctx';c.textContent='UGC NET \u00b7 Paper 1 & Law 058';bar.appendChild(c);h.parentNode.insertBefore(bar,h)}catch(e){}}
+function run(){if(document.querySelector('script[src*="accessibility.js"]')){var n=0;(function t(){if(inBar())return;if(++n>6)return ownBar();setTimeout(t,120)})()}else if(!inBar())ownBar()}
+if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();

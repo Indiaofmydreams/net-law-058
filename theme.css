@@ -567,3 +567,14 @@ html:root:root:root:root footer .footer-grid strong{color:#ffd23f}
 html:root:root:root:root[data-mode=dark] .plan-card{--pt:var(--chip)}
 html:root:root:root:root[data-mode=dark] .plan-card .pc-flag{background:var(--chip);color:var(--text)}
 html:root:root:root:root .pc-flag{background:var(--pt,var(--n-hl))}
+html:root:root:root:root .nl-allexams,html:root:root:root:root #a11y-bar a.nl-allexams{display:inline-flex;align-items:center;gap:8px;box-sizing:border-box;min-height:44px;height:auto;line-height:1;padding:0 18px 0 14px;margin-right:auto;border:3px solid var(--nk);border-radius:999px;background:#ffd23f;color:#14183a;font-weight:800;font-size:.95rem;text-decoration:none;white-space:nowrap;box-shadow:3px 3px 0 var(--n-pk,#ff5d8f);transition:transform .12s,box-shadow .12s}
+html:root:root:root:root .nl-allexams:hover,html:root:root:root:root #a11y-bar a.nl-allexams:hover{background:#ffd23f;color:#14183a;transform:translate(2px,2px);box-shadow:1px 1px 0 var(--n-pk,#ff5d8f)}
+html:root:root:root:root .nl-allexams:focus-visible,html:root:root:root:root #a11y-bar a.nl-allexams:focus-visible{outline:3px solid var(--text);outline-offset:3px}
+html:root:root:root:root .nl-allexams svg{width:18px;height:18px;flex:none}
+html:root:root:root:root #nl-back{display:flex;align-items:center;gap:12px;padding:8px max(16px,calc((100% - 1400px)/2));background:var(--surface);border-bottom:3px solid var(--nk)}
+html:root:root:root:root #nl-back .nl-allexams{margin-right:0}
+html:root:root:root:root #nl-back .nl-back-ctx{margin-left:auto;font-weight:700;font-size:.85rem;color:var(--text2)}
+@media (max-width:640px){html:root:root:root:root #nl-back .nl-back-ctx{display:none}
+html:root:root:root:root .nl-allexams,html:root:root:root:root #a11y-bar a.nl-allexams{font-size:.9rem;padding:0 14px 0 10px}}
+@media print{html:root:root:root:root #nl-back{display:none}}
+html:root:root:root:root .nl-allexams span,html:root:root:root:root #a11y-bar .nl-allexams span,html:root:root:root:root #a11y-bar a.nl-allexams,html:root:root:root:root #a11y-bar a.nl-allexams span,html:root:root:root:root #a11y-bar a.nl-allexams svg{color:#14183a}
