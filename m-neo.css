@@ -1,0 +1,58 @@
+/* NET Law-Verse app, neo look for UGC NET screens (same visual language as the website's NET pages and the
+   CLAT PG / CUET PG / AILET / AIBE sites). Active only while <html data-neo="net"> (see m-neo.js). */
+html[data-neo=net]:not(#nx){--nk:#14183a;--nsh:#14183a;--non:#14183a;--non-t:#fff;--n1:#e0d4ff;--n2:#bfa8ff;--n3:#94b8ff;--n4:#8de3ee;--npk:#ff5d8f}
+html[data-neo=net][data-mode=dark]:not(#nx){--nk:#aab3e8;--nsh:#000;--non:var(--ac);--non-t:#0a0d19}
+html[data-neo=net][data-mode=dark]:not(#nx) body,html[data-neo=net][data-mode=dark]:not(#nx) #app{background:var(--bg)}
+html[data-neo=net]:not([data-mode=dark]):not([data-scheme=midnight]):not([data-scheme=ruby]):not([data-scheme=graphite]):not(#nx){--bg:#f5f0ff;--surface:#fff;--line:#14183a;--line2:#14183a;--card:#14183a;--text:#14183a;--text2:#3b4170;--mut:#555b7d;--btn:#14183a;--deep:#14183a;--deep2:#14183a}
+html[data-neo=net]:not([data-mode=dark]):not([data-scheme=midnight]):not([data-scheme=ruby]):not([data-scheme=graphite]):not(#nx) body,
+html[data-neo=net]:not([data-mode=dark]):not([data-scheme=midnight]):not([data-scheme=ruby]):not([data-scheme=graphite]):not(#nx) #app{background:linear-gradient(160deg,var(--n1) 0%,var(--n2) 38%,var(--n3) 72%,var(--n4) 100%) fixed}
+html[data-neo=net]:not(#nx) body{font-family:'Manrope',system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+/* top bar + install strip + bottom nav */
+html[data-neo=net]:not(#nx) #top{background:var(--surface);color:var(--text);border-bottom:3px solid var(--nk);box-shadow:none}
+html[data-neo=net]:not(#nx) #top h1,html[data-neo=net]:not(#nx) #top .ib,html[data-neo=net]:not(#nx) #top small,html[data-neo=net]:not(#nx) #top .wd{color:var(--text)}
+html[data-neo=net]:not(#nx) #top h1 small{color:var(--text2);font-weight:700}
+html[data-neo=net]:not(#nx) #top .ib{border-radius:12px}
+html[data-neo=net]:not(#nx) #top .ib:active{background:var(--chip)}
+html[data-neo=net]:not(#nx) #ins{background:var(--surface);border-bottom:3px solid var(--nk)}
+html[data-neo=net]:not(#nx) #nav{background:var(--surface);backdrop-filter:none;-webkit-backdrop-filter:none;border-top:3px solid var(--nk)}
+html[data-neo=net]:not(#nx) #nav a{color:var(--text2);font-weight:800}
+html[data-neo=net]:not(#nx) #nav a.on{color:var(--text)}
+html[data-neo=net]:not(#nx) #nav a.on .ni{background:var(--non);color:var(--non-t);border:2.5px solid var(--nk);box-shadow:2px 2px 0 var(--npk)}
+/* buttons, chips, segmented tabs */
+html[data-neo=net]:not(#nx) .btn{border:3px solid var(--nk);border-radius:999px;font-weight:800;box-shadow:3px 3px 0 var(--npk)}
+html[data-neo=net]:not(#nx) .btn:not(.lt):not(.ghost){background:var(--non);color:var(--non-t)}
+html[data-neo=net]:not(#nx) .btn.lt,html[data-neo=net]:not(#nx) .btn.ghost{background:var(--surface);color:var(--text);box-shadow:3px 3px 0 var(--nsh)}
+html[data-neo=net]:not(#nx) .btn:active{box-shadow:1px 1px 0 var(--npk);transform:translate(2px,2px)}
+html[data-neo=net]:not(#nx) .chip,html[data-neo=net]:not(#nx) .pill{border:2.5px solid var(--nk);border-radius:999px;font-weight:800}
+html[data-neo=net]:not(#nx) .chip.on,html[data-neo=net]:not(#nx) .pill.on{background:var(--non);color:var(--non-t);border-color:var(--nk)}
+html[data-neo=net]:not(#nx) .seg{background:var(--surface);border:3px solid var(--nk);border-radius:999px;padding:3px}
+html[data-neo=net]:not(#nx) .seg button{border-radius:999px;font-weight:800;color:var(--text)}
+html[data-neo=net]:not(#nx) .seg button.on{background:var(--non);color:var(--non-t);box-shadow:none}
+/* lists and cards */
+html[data-neo=net]:not(#nx) .rows{background:var(--surface);border:3px solid var(--nk);border-radius:22px;box-shadow:5px 5px 0 var(--nsh)}
+html[data-neo=net]:not(#nx) .row{border-color:var(--nk);border-bottom-width:2px}
+html[data-neo=net]:not(#nx) .rows.two .row:nth-child(odd){border-right:2px solid var(--nk)}
+html[data-neo=net]:not(#nx) .row h3,html[data-neo=net]:not(#nx) .w h2,html[data-neo=net]:not(#nx) .w h3{color:var(--text);font-weight:800;letter-spacing:-.02em}
+html[data-neo=net]:not(#nx) .row p{color:var(--text2);font-weight:600}
+html[data-neo=net]:not(#nx) .ico{border:2.5px solid var(--nk);box-shadow:2px 2px 0 var(--nsh);color:#14183a;background:#e3edff}
+html[data-neo=net]:not(#nx) .row:nth-child(5n+2) .ico{background:#ffe3ec}
+html[data-neo=net]:not(#nx) .row:nth-child(5n+3) .ico{background:#d8f6f2}
+html[data-neo=net]:not(#nx) .row:nth-child(5n+4) .ico{background:#fff3c4}
+html[data-neo=net]:not(#nx) .row:nth-child(5n+5) .ico{background:#ece6ff}
+html[data-neo=net]:not(#nx) .card,html[data-neo=net]:not(#nx) .box,html[data-neo=net]:not(#nx) .tile,html[data-neo=net]:not(#nx) .info{border:3px solid var(--nk);border-radius:22px;box-shadow:5px 5px 0 var(--nsh)}
+html[data-neo=net]:not(#nx) .opt{border:2.5px solid var(--nk);border-radius:16px}
+html[data-neo=net]:not(#nx) .tm,html[data-neo=net]:not(#nx) #sheet{border:3px solid var(--nk)}
+html[data-neo=net]:not(#nx) input,html[data-neo=net]:not(#nx) select,html[data-neo=net]:not(#nx) textarea{border:2.5px solid var(--nk);border-radius:14px}
+html[data-neo=net]:not(#nx) #view,html[data-neo=net]:not(#nx) main{background:transparent}
+
+html[data-neo=net]:not(#nx) #top .pill,html[data-neo=net]:not(#nx) #top .qbar .pill{background:var(--surface);color:var(--text);border:2.5px solid var(--nk)}
+html[data-neo=net]:not(#nx) #top .pill:disabled{opacity:.5}
+html[data-neo=net]:not(#nx) #top #tm{background:var(--non);color:var(--non-t)}
+html[data-neo=net]:not(#nx) #top .qbar{background:transparent}
+html[data-neo=net]:not(#nx) #foot{background:var(--surface);border-top:3px solid var(--nk)}
+html[data-neo=net]:not(#nx) .fb{background:var(--surface);color:var(--text);border:3px solid var(--nk);border-radius:999px;font-weight:800;box-shadow:3px 3px 0 var(--nsh)}
+html[data-neo=net]:not(#nx) .fb.pri{background:var(--non);color:var(--non-t);box-shadow:3px 3px 0 var(--npk)}
+html[data-neo=net]:not(#nx) .fb:disabled{opacity:.45;box-shadow:none}
+html[data-neo=net]:not(#nx) .info>div{border-color:var(--nk)}
+html[data-neo=net]:not(#nx) .badge{border:2.5px solid var(--nk);font-weight:800}
+html[data-neo=net]:not(#nx) .info,html[data-neo=net]:not(#nx) .opt{background:var(--surface)}
