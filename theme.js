@@ -20,3 +20,8 @@ function inBar(){try{if(document.querySelector('.nl-allexams'))return true;var b
 function ownBar(){try{if(document.querySelector('.nl-allexams'))return;var h=document.querySelector('header.site-header')||document.querySelector('header');if(!h||!h.parentNode)return;var bar=document.createElement('div');bar.id='nl-back';bar.setAttribute('role','navigation');bar.setAttribute('aria-label','Switch exam');bar.appendChild(mk());var c=document.createElement('span');c.className='nl-back-ctx';c.textContent='UGC NET \u00b7 Paper 1 & Law 058';bar.appendChild(c);h.parentNode.insertBefore(bar,h)}catch(e){}}
 function run(){if(document.querySelector('script[src*="accessibility.js"]')){var n=0;(function t(){if(inBar())return;if(++n>6)return ownBar();setTimeout(t,120)})()}else if(!inBar())ownBar()}
 if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',run);else run()})();
+/* Recent pages: remembers the last few NET pages opened (this browser only) so the landing page launcher can offer "Continue". */
+(function(){try{var p=location.pathname;if(p==='/'||/^\/(index|offline)\.html$/.test(p)||!document.querySelector('.site-header'))return;
+var t=(document.title||'').replace(/\s*[|\u2013\u2014-]\s*(NET Law-Verse|netlawverse[^|]*)\s*$/i,'').replace(/\s+/g,' ').trim();if(!t)return;if(t.length>64)t=t.slice(0,62).replace(/\s+\S*$/,'')+'\u2026';
+var K='nl-ln-recent',a=JSON.parse(localStorage.getItem(K)||'[]');if(!Array.isArray(a))a=[];
+a=a.filter(function(x){return x&&x.u!==p});a.unshift({u:p,t:t,d:Date.now()});localStorage.setItem(K,JSON.stringify(a.slice(0,6)))}catch(e){}})();
